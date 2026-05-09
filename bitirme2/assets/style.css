@@ -1,0 +1,39 @@
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body { background: #f4f6f9; }
+.container {
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+}
+.login-box {
+    background: #fff; padding: 30px; width: 350px;
+    border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); text-align: center;
+}
+.login-box h2 {
+    margin-bottom: 25px; color: #333; display: flex; align-items: center; gap: 10px; justify-content: center;
+}
+.burger-icon {
+    background: linear-gradient(45deg, #ff6b00, #ffcc00);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 28px;
+}
+.login-box input {
+    width: 100%; padding: 12px; margin: 10px 0; border-radius: 6px;
+    border: 1px solid #ddd; transition: 0.3s;
+}
+.login-box input:focus { border-color: #ed6313; outline: none; }
+.login-box button {
+    width: 100%; padding: 12px; background: #ed6313; border: none;
+    color: white; border-radius: 6px; cursor: pointer; font-weight: bold; transition: 0.3s;
+}
+.login-box button:hover { background: #d45610; transform: translateY(-1px); }
+.navbar {
+    background: #ed6313; padding: 15px 30px; color: white;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.navbar a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+.navbar a:hover { opacity: 0.8; }
+.card {
+    background: white; padding: 30px; margin: 20px;
+    border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
